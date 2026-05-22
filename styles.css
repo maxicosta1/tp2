@@ -1,0 +1,65 @@
+@font-face {
+    font-family: 'aventura';
+    src: url('adventuretime.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    padding: 20px;
+    background-color: 	#029ac3;
+    font-family: 'aventura', sans-serif;
+}
+
+
+.characters {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    font-family: 'aventura', sans-serif;
+}
+
+.container {
+    background-color: 	#59a694;
+    align-items: center;
+    text-align: center;
+    width: 300px;  
+    padding: 60px;
+    padding-bottom: 10px;
+    border-radius: 30px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    box-shadow: rgb(85, 91, 255) 0px 0px 0px 3px, rgb(31, 193, 27) 0px 0px 0px 6px, rgb(255, 217, 19) 0px 0px 0px 9px, rgb(255, 156, 85) 0px 0px 0px 12px, rgb(255, 85, 85) 0px 0px 0px 15px;
+}
+
+.image {
+    border-radius: 30px;
+    width: 100%;
+    height: auto;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+}
+
+.title {
+    text-align: center;
+    color:  white;
+    font-family: sans-serif;
+}
+
+.descripcion {
+    text-align: center;
+    font-size: x-large;
+    color:  white;
+    font-family: sans-serif;
+    background-color:	#ffba1e;
+    padding: 10px;
+    border-radius: 20px;
+   box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+}
+.caracteristicas {
+    text-align: center;
+    font-size: x-large;
+    color:  white;
+    font-family: sans-serif;
+    background-color: #fe66ca;
+    border-radius: 20px;
+    box-shadow: rgba(240, 46, 170, 0.4) -5px 5px, rgba(240, 46, 170, 0.3) -10px 10px, rgba(240, 46, 170, 0.2) -15px 15px, rgba(240, 46, 170, 0.1) -20px 20px, rgba(240, 46, 170, 0.05) -25px 25px;
+}
